@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fufu4826&theme=github-compact&hide_border=true&area=true" width="95%" />
+  <img src="https://streak-stats.demolab.com?user=fufu4826&hide_border=true&theme=transparent&locale=th" />
 </p>
 
 <div align="center">
