@@ -16,7 +16,7 @@
 |---|---|
 | [**allAR**](https://github.com/fufu4826/allAR) | คลังภูมิปัญญาชุมชน 3D/AR (Next.js + MariaDB, Docker Compose) |
 | [**sakon-learning-sites-3d**](https://github.com/fufu4826/sakon-learning-sites-3d) | เว็บไซต์แหล่งเรียนรู้และพิพิธภัณฑ์ท้องถิ่นจังหวัดสกลนครแบบ 3 มิติและ AR |
-| [**ARModel**](https://github.com/fufu4826/ARModel) | [ar-model-sigma.vercel.app](https://ar-model-sigma.vercel.app) |
+| [**ARModel**](https://github.com/fufu4826/ARModel) | แหล่งเรียนรู้ชุมชน: โมเดล 3 มิติ, AR, เสียงบรรยาย และระบบผู้ดูแล (Flask) · [เว็บไซต์](https://ar-model-sigma.vercel.app) |
 | [**labborrow**](https://github.com/fufu4826/labborrow) | ระบบยืมอุปกรณ์ห้องปฏิบัติการเคมี (Django) |
 | [**smartlock-esp32**](https://github.com/fufu4826/smartlock-esp32) | ต้นแบบ SmartLock บน ESP32: เข้าด้วย QR, Admin PIN, แจ้งเตือนผ่าน LINE |
 | [**CapsLangSwitcher**](https://github.com/fufu4826/CapsLangSwitcher) | โปรแกรม Windows เปลี่ยนปุ่ม Caps Lock เป็นปุ่มสลับภาษา |
