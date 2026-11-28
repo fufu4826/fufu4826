@@ -24,12 +24,8 @@
 ## 📊 สถิติ
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fufu4826&show_icons=true&hide_border=true&theme=transparent&locale=th" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fufu4826&show_icons=true&hide=stars,issues,contribs&hide_rank=true&hide_border=true&theme=transparent&locale=th" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fufu4826&layout=compact&hide_border=true&theme=transparent&langs_count=8&locale=th" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fufu4826&hide_border=true&theme=transparent&locale=th" />
 </p>
 
 <div align="center">
