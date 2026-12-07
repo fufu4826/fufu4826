@@ -12,6 +12,12 @@
   <img src="https://skillicons.dev/icons?i=docker,vercel,cloudflare,mysql,git,github&perline=6" />
 </p>
 
+### 🤖 AI ที่ใช้ทำงาน
+
+<p align="center">
+  <img src="assets/ai-tools.svg" width="100%" alt="Claude Code, Codex, Antigravity" />
+</p>
+
 ## 🌐 ผลงานที่ใช้งานจริง
 
 <table>
