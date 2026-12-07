@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=fufu4826&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20%C2%B7%203D%2FAR%20%C2%B7%20Windows%20%C2%B7%20AI%20Skills&descSize=18&descAlignY=58" width="100%" />
+<img src="assets/header.svg" width="100%" alt="fufu4826" />
 
 </div>
 
@@ -67,6 +67,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
 
 </div>
