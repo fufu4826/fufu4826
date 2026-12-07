@@ -126,14 +126,14 @@ def langs_card(u):
 
 def repo_card(r):
     lang = r["primaryLanguage"] or {"name": "", "color": MUTED}
-    body = (f'<text x="20" y="34" fill="{ACCENT}" font-size="16" font-weight="600">📁 {esc(r["name"])}</text>')
+    body = (f'<text x="20" y="34" fill="{ACCENT}" font-size="19" font-weight="600">📁 {esc(r["name"])}</text>')
     for i, line in enumerate(wrap(SHORT.get(r["name"], r["description"]), 46)):
-        body += f'<text x="20" y="{62 + 20 * i}" fill="{MUTED}" font-size="13">{esc(line)}</text>'
-    foot = f'<circle cx="26" cy="{118}" r="6" fill="{lang["color"] or MUTED}"/>' \
-           f'<text x="38" y="123" fill="{FG}" font-size="12">{esc(lang["name"])}</text>'
+        body += f'<text x="20" y="{66 + 23 * i}" fill="{MUTED}" font-size="15.5">{esc(line)}</text>'
+    foot = f'<circle cx="27" cy="128" r="7" fill="{lang["color"] or MUTED}"/>' \
+           f'<text x="41" y="133" fill="{FG}" font-size="14">{esc(lang["name"])}</text>'
     if r["stargazerCount"]:
-        foot += f'<text x="140" y="123" fill="{FG}" font-size="12">⭐ {r["stargazerCount"]}</text>'
-    return frame(400, 140, body + foot)
+        foot += f'<text x="150" y="133" fill="{FG}" font-size="14">⭐ {r["stargazerCount"]}</text>'
+    return frame(400, 152, body + foot)
 
 
 def main():

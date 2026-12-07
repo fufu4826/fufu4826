@@ -21,8 +21,8 @@
       <h3><a href="https://phuphan-ar.vercel.app">Puparn-AR</a></h3>
       สื่อการเรียนรู้ศูนย์ศึกษาการพัฒนาภูพาน ด้วยเทคโนโลยีความเป็นจริงเสริม ผ่านโมเดล 3D และ AR
       <br/><br/>
-      <a href="https://phuphan-ar.vercel.app"><img src="https://img.shields.io/badge/เปิดเว็บไซต์-2563eb?style=flat-square&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/fufu4826/ARModel"><img src="https://img.shields.io/badge/โค้ด-ARModel-24292f?style=flat-square&logo=github" /></a>
+      <a href="https://phuphan-ar.vercel.app"><img src="https://img.shields.io/badge/Live_site-2563eb?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <a href="https://github.com/fufu4826/ARModel"><img src="https://img.shields.io/badge/Code-ARModel-24292f?style=flat-square&logo=github" /></a>
       <img src="https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask" />
     </td>
     <td width="50%" valign="top">
@@ -30,8 +30,8 @@
       <h3><a href="https://bantle.vercel.app">บ้านเติ้ล</a></h3>
       โปรแกรมปรับ Windows สำหรับเล่นเกม อธิบายเป็นภาษาไทยทุกค่า และกดย้อนกลับได้ทุกค่า
       <br/><br/>
-      <a href="https://bantle.vercel.app"><img src="https://img.shields.io/badge/ดาวน์โหลด-f97316?style=flat-square&logo=windows&logoColor=white" /></a>
-      <a href="https://github.com/fufu4826/bantle"><img src="https://img.shields.io/badge/โค้ด-bantle-24292f?style=flat-square&logo=github" /></a>
+      <a href="https://bantle.vercel.app"><img src="https://img.shields.io/badge/Download-f97316?style=flat-square&logo=windows&logoColor=white" /></a>
+      <a href="https://github.com/fufu4826/bantle"><img src="https://img.shields.io/badge/Code-bantle-24292f?style=flat-square&logo=github" /></a>
       <img src="https://img.shields.io/badge/.NET_WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
     </td>
   </tr>
